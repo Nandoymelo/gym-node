@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    // Environment Settings
+    "module": "nodenext",
+    "moduleResolution": "bundler",
+    "target": "es2022",
+    "lib": ["ESNext"],
+    "baseUrl": "./",
+    "paths": {
+      "@/*": ["./src/*"],
+    },
+
+    // Root e build
+    "rootDir": "./src",
+    "outDir": "./build",
+
+    // Declarations
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+
+
+    // Type checking rigoroso
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+
+    
+    "jsx": "react-jsx",
+    "esModuleInterop": true
+  },
+  "include": ["src"]
+}
